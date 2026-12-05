@@ -1,6 +1,8 @@
 # World News in One Image — 5 December 2026
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-news--image--20261205-black)](https://make.fun/bounty/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Carsonzb/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Carsonzb/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 An entry for the make.fun daily news-image competition:
 <https://make.fun/bounty/news-image-20261205>
